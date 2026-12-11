@@ -1,4 +1,4 @@
-# Time Line
+# Tickless
 
 Time Line is a desktop game about estimating elapsed time. Hold `Space` and release it when you think the target duration has passed. It’s built with Node.js, and raylib.
 
